@@ -1,40 +1,549 @@
-# TECHMIND PRESS — Privacy Policy
 
-**Last updated: December 22, 2026**
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="TECHMIND PRESS Privacy Policy. Learn how we handle information and protect bookstore users.">
+<title>Privacy & Trust | TECHMIND PRESS</title>
 
-## 1. Introduction
-TECHMIND PRESS respects the privacy of users who access our digital bookstore through Telegram.
+<style>
+:root {
+  --bg: #101010;
+  --panel: #191919;
+  --panel2: #202020;
+  --gold: #d6b15e;
+  --orange: #f28c28;
+  --white: #f5f2eb;
+  --muted: #aaa49a;
+  --border: #34312b;
+}
 
-## 2. Information We May Collect
-When the bookstore becomes operational, we may collect:
-- Telegram user ID and public username.
-- Book selections and order history.
-- Order references and payment status.
-- Payment references or proof submitted for verification.
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-## 3. How We Use Information
-Information may be used to:
-- Manage the bookstore.
-- Process and track orders.
-- Verify payments.
-- Deliver purchased digital books.
-- Provide customer support.
+html { scroll-behavior: smooth; }
 
-## 4. Payment Safety
-Never send your bank password, PIN, or one-time verification code through Telegram. Payment verification should use only approved payment information.
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
 
-## 5. Sharing Information
-We do not sell personal information. Information may be shared with payment providers when necessary to process transactions.
+a { color: inherit; text-decoration: none; }
 
-## 6. Data Protection and Retention
-We will take reasonable steps to protect collected information and retain it only as long as needed for legitimate business and record-keeping purposes.
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(16,16,16,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
 
-## 7. User Requests
-Users may contact TECHMIND PRESS to ask about their information or request deletion where appropriate.
+.nav {
+  max-width: 1150px;
+  margin: auto;
+  padding: 17px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
 
-## 8. Contact
-Official Telegram channel: https://t.me/TechMindPress
+.brand {
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
 
-**TECHMIND PRESS**
+.brand span { color: var(--gold); }
 
-*Learn Technology. Build Skills. Shape Your Future.*
+.nav a:last-child {
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 55px 22px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #563b172c, transparent 65%),
+    var(--bg);
+}
+
+.tag {
+  display: inline-block;
+  color: var(--orange);
+  border: 1px solid #f28c2855;
+  background: #f28c2810;
+  border-radius: 30px;
+  padding: 6px 15px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  line-height: 1.15;
+  margin: 23px 0;
+}
+
+h1 span {
+  background: linear-gradient(90deg, var(--gold), var(--orange));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: auto;
+  color: var(--muted);
+}
+
+.date {
+  color: var(--gold);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--white);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn.primary {
+  color: #17120a;
+  background: linear-gradient(100deg, var(--gold), var(--orange));
+  border: none;
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0 45px;
+}
+
+.feature {
+  background: var(--panel);
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+}
+
+.feature .symbol {
+  color: var(--orange);
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.feature h3 {
+  color: var(--gold);
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 85px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 20px;
+}
+
+.sidebar h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 9px 11px;
+  border-radius: 7px;
+  color: var(--muted);
+  font-size: 13px;
+  margin: 3px 0;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  color: var(--orange);
+  background: #f28c2812;
+}
+
+.content { min-width: 0; }
+
+.intro {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.section {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  scroll-margin-top: 95px;
+}
+
+.section summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 19px 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.section summary::-webkit-details-marker { display: none; }
+
+.section summary:hover { color: var(--gold); }
+
+.section summary span:last-child {
+  color: var(--orange);
+  font-size: 22px;
+  transition: transform .2s;
+}
+
+.section[open] summary span:last-child {
+  transform: rotate(45deg);
+}
+
+.section-body {
+  padding: 0 21px 22px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.section-body p { margin-top: 15px; }
+
+.section-body ul {
+  padding-left: 22px;
+  margin-top: 12px;
+}
+
+.section-body li { margin: 7px 0; }
+
+.highlight {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.notice {
+  background: #f28c2810;
+  border: 1px solid #f28c2844;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.notice strong { color: var(--orange); }
+
+footer {
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 35px 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer strong {
+  display: block;
+  font-size: 18px;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+footer a { color: var(--orange); }
+
+@media(max-width: 750px) {
+  .features { grid-template-columns: 1fr; }
+  .layout { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .sidebar nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+  }
+  .container { padding: 35px 16px; }
+  .hero { padding: 50px 16px; }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#">TECHMIND <span>PRESS.</span></a>
+    <a href="https://t.me/TechMindPress" target="_blank" rel="noopener">
+      OFFICIAL CHANNEL ↗
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="tag">OUR COMMITMENT TO YOU</span>
+  <h1>Privacy & <span>Trust.</span></h1>
+  <p>
+    Your information matters. Discover how TECHMIND PRESS
+    plans to handle information, protect users and manage
+    bookstore services responsibly.
+  </p>
+  <div class="date">LAST UPDATED: DECEMBER 22, 2026</div>
+
+  <div class="actions">
+    <button class="btn primary" onclick="document.getElementById('policy').scrollIntoView()">
+      Explore Policy ↓
+    </button>
+    <button class="btn" onclick="window.print()">
+      Print Policy
+    </button>
+  </div>
+</section>
+
+<main class="container">
+
+  <div class="features">
+    <div class="feature">
+      <div class="symbol">◈</div>
+      <h3>Transparency</h3>
+      <p>Clear information about how data may be used.</p>
+    </div>
+    <div class="feature">
+      <div class="symbol">✦</div>
+      <h3>Responsibility</h3>
+      <p>Careful handling of bookstore information.</p>
+    </div>
+    <div class="feature">
+      <div class="symbol">◇</div>
+      <h3>Your Rights</h3>
+      <p>Ways to contact us about your information.</p>
+    </div>
+  </div>
+
+  <div class="layout" id="policy">
+
+    <aside class="sidebar">
+      <h3>POLICY CONTENTS</h3>
+      <nav>
+        <a href="#s1">01. Introduction</a>
+        <a href="#s2">02. Information</a>
+        <a href="#s3">03. Usage</a>
+        <a href="#s4">04. Payments</a>
+        <a href="#s5">05. Sharing</a>
+        <a href="#s6">06. Protection</a>
+        <a href="#s7">07. Your Rights</a>
+        <a href="#s8">08. Contact</a>
+      </nav>
+    </aside>
+
+    <div class="content">
+
+      <p class="intro">
+        Welcome to TECHMIND PRESS. Please read the following
+        policy to understand our intended approach to privacy.
+      </p>
+
+      <details class="section" id="s1" open>
+        <summary><span>01. Introduction</span><span>+</span></summary>
+        <div class="section-body">
+          <p>
+            TECHMIND PRESS operates a digital bookstore through
+            Telegram. We respect the privacy of people using
+            our services and aim to handle information responsibly.
+          </p>
+        </div>
+      </details>
+
+      <details class="section" id="s2">
+        <summary><span>02. Information We May Collect</span><span>+</span></summary>
+        <div class="section-body">
+          <p>When the bookstore is operational, information may include:</p>
+          <ul>
+            <li>Telegram user ID and public username.</li>
+            <li>Selected books and order history.</li>
+            <li>Order references and payment status.</li>
+            <li>Payment references or proof submitted for verification.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="section" id="s3">
+        <summary><span>03. How Information Is Used</span><span>+</span></summary>
+        <div class="section-body">
+          <p>Information may be used to:</p>
+          <ul>
+            <li>Operate the digital bookstore.</li>
+            <li>Process and track orders.</li>
+            <li>Verify payments.</li>
+            <li>Deliver purchased digital books.</li>
+            <li>Provide customer support.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="section" id="s4">
+        <summary><span>04. Payment Safety</span><span>+</span></summary>
+        <div class="section-body">
+          <p>
+            Customers should never send bank passwords, PINs
+            or one-time verification codes through Telegram.
+          </p>
+          <p>
+            Payment information and verification procedures
+            should be clearly communicated before a purchase.
+          </p>
+        </div>
+      </details>
+
+      <details class="section" id="s5">
+        <summary><span>05. Sharing Information</span><span>+</span></summary>
+        <div class="section-body">
+          <p>
+            TECHMIND PRESS does not intend to sell personal
+            information. Information may be shared with payment
+            providers when necessary to process transactions.
+          </p>
+        </div>
+      </details>
+
+      <details class="section" id="s6">
+        <summary><span>06. Data Protection & Retention</span><span>+</span></summary>
+        <div class="section-body">
+          <p>
+            Reasonable steps will be taken to protect collected
+            information. Records should be retained only as long
+            as needed for legitimate service, security and
+            applicable record-keeping purposes.
+          </p>
+        </div>
+      </details>
+
+      <details class="section" id="s7">
+        <summary><span>07. Your Requests & Rights</span><span>+</span></summary>
+        <div class="section-body">
+          <p>
+            Users may contact TECHMIND PRESS to ask about
+            their personal information or request deletion
+            where appropriate.
+          </p>
+        </div>
+      </details>
+
+      <details class="section" id="s8">
+        <summary><span>08. Contact TECHMIND PRESS</span><span>+</span></summary>
+        <div class="section-body">
+          <p>
+            For privacy-related questions, contact us through
+            our official Telegram channel.
+          </p>
+          <p>
+            <a class="highlight" href="https://t.me/TechMindPress"
+               target="_blank" rel="noopener">
+              Visit TECHMIND PRESS on Telegram ↗
+            </a>
+          </p>
+        </div>
+      </details>
+
+      <div class="notice">
+        <strong>Important:</strong>
+        This policy must be reviewed and updated to match the
+        actual information collected, payment providers,
+        storage practices and deletion procedures before
+        the bookstore begins operating.
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <strong>TECHMIND PRESS</strong>
+  Learn Technology. Build Skills. Shape Your Future.
+  <p style="margin-top:12px">
+    <a href="https://t.me/TechMindPress">Telegram Channel</a>
+    · Privacy & Trust
+  </p>
+  <p style="margin-top:10px">© 2026 TECHMIND PRESS</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll(".section");
+const links = document.querySelectorAll(".sidebar a");
+
+sections.forEach(section => {
+  section.addEventListener("toggle", () => {
+    if (section.open) {
+      sections.forEach(other => {
+        if (other !== section) other.open = false;
+      });
+    }
+  });
+});
+
+links.forEach(link => {
+  link.addEventListener("click", () => {
+    links.forEach(item => item.classList.remove("active"));
+    link.classList.add("active");
+  });
+});
+</script>
+
+</body>
+</html>
